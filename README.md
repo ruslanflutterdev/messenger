@@ -1,16 +1,30 @@
-# messenger
+# 💬 Messenger App
 
-A new Flutter project.
+**Messenger** — это UI-прототип мессенджера на Flutter. Приложение демонстрирует реализацию списка контактов и экрана переписки с использованием кастомных виджетов.
 
-## Getting Started
+## ✨ Основные возможности
 
-This project is a starting point for a Flutter application.
+* **👥 Список контактов**: Экран со списком пользователей, отображающий аватары и имена.
+* **💬 Экран чата**: При нажатии на контакт открывается диалог.
+* **🎨 Кастомные пузыри сообщений**: Реализован виджет `MessageWidget` для красивого отображения входящих и исходящих сообщений.
+* **🖼️ Аватары**: Использование локальных ассетов для профилей пользователей.
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠 Технологический стек
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* **Фреймворк**: [Flutter](https://flutter.dev/) (Dart)
+* **Навигация**: Базовая навигация между экранами (`Navigator.push`).
+* **UI**: Material Design.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Структура проекта
+
+Код разбит на отдельные модули для чистоты и удобства поддержки:
+
+```text
+lib/
+├── screens/ (или в корне lib/)
+│   ├── contacts_screen.dart # Главный экран (Список контактов)
+│   ├── chat_screen.dart     # Экран переписки с выбранным пользователем
+├── widgets/ (или в корне lib/)
+│   ├── message_widget.dart  # Виджет одного сообщения (пузырь с текстом)
+│   └── panned_container.dart # Вспомогательный контейнер (если используется)
+└── main.dart                # Точка входа в приложение
